@@ -2,6 +2,10 @@
 
 source "https://rubygems.org"
 
+# Development/CI Ruby. Without this, Dependabot falls back to the gemspec's
+# required_ruby_version (>= 2.6.0) and resolves against Ruby 2.6.
+ruby ">= 3.2.0"
+
 # Specify your gem's dependencies in lucide-rails.gemspec
 gemspec
 
