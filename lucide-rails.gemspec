@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary = "Ruby on Rails views helper method for rendering Lucide icons."
   spec.homepage = "https://github.com/heyvito/lucide-rails"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 2.6.0"
+  spec.required_ruby_version = ">= 3.2.0"
 
   spec.metadata["allowed_push_host"] = "https://rubygems.org"
 
