@@ -1,5 +1,8 @@
 ## [Unreleased]
 
+### Changed
+ - Minimum supported Ruby version is now 3.2.0 (was 2.6.0)
+
 ### Added
  - `ad`
  - `angle`
