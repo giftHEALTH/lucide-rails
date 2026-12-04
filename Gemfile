@@ -13,12 +13,12 @@ gem "rake", "~> 13.4"
 
 gem "rspec", "~> 3.13"
 
-gem "rubocop", "~> 1.21"
+gem "rubocop", "~> 1.93"
 
-gem "byebug", "~> 11.1"
+gem "byebug", "~> 13.0"
 
-gem "simplecov", "~> 0.22.0", require: false
+gem "simplecov", "~> 1.2.0", require: false
 
 gem "combustion", "~> 1.7"
 
-gem "rspec-rails", "~> 6.1"
+gem "rspec-rails", "~> 8.1"
